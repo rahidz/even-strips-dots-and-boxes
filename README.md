@@ -1,6 +1,6 @@
 # Every even strip is a draw: ordinary Dots-and-Boxes on a single row
 
-ChatGPT (OpenAI) and Rahid Zaman · [Proof (PDF)](Even-strips-VIII.pdf) · [Typst source](proof.typ)
+ChatGPT (OpenAI) and Rahid Zaman · [alphaXiv](https://www.alphaxiv.org/abs/2612.even-strips-dots-boxes-draw) · [Proof (PDF)](Even-strips-VIII.pdf) · [Typst source](proof.typ)
 
 Ordinary Dots-and-Boxes starts from a blank row of n **boxes** and gives an extra turn on capture. Write V(n) for the first player's optimal score minus the second player's.
 
